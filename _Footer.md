@@ -8,5 +8,4 @@ RuleSet´s empleados sobre PMD:
 * Unnecessary. The Unnecessary Ruleset contains a collection of rules for unnecessary code.
 * Unused Code. The Unused Code ruleset contains rules that find unused or ineffective code.
 * Security Code Guidelines. These rules check the security guidelines from Sun
-* Comments. Rules intended to catch errors related to code comments.
 * Design. The Design ruleset contains rules that flag suboptimal code implementations. Alternate approachesare suggested.
